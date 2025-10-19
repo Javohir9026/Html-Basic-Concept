@@ -1,0 +1,173 @@
+<!DOCTYPE html> <!-- HTML5 hujjat ekanini bildiradi -->
+<html lang="en"> <!-- HTML hujjat boshlanishi, til inglizcha -->
+<head> <!-- Head qismi: meta, title, link, script -->
+
+  <meta charset="UTF-8"> <!-- Belgilar kodirovkasi, o'zbekcha harflar to'g'ri chiqishi uchun -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Mobil moslik -->
+  <title>HTML Asoslari</title> <!-- Sahifa nomi (brauzer tabida chiqadi) -->
+
+  <!-- External CSS ulangan -->
+  <link rel="stylesheet" href="style.css"> <!-- tashqi CSS faylga bog'lanish -->
+  
+  <!-- Ichki CSS misol uchun -->
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f0f2f5;
+      margin: 0;
+      padding: 0;
+    }
+    header, footer {
+      background: #333;
+      color: white;
+      text-align: center;
+      padding: 15px;
+    }
+    main {
+      padding: 20px;
+    }
+    section {
+      background: white;
+      padding: 15px;
+      margin-bottom: 20px;
+      border-radius: 8px;
+    }
+  </style>
+</head>
+
+<body> <!-- Ko‘rinadigan kontent shu yerda bo‘ladi -->
+
+  <!-- ===== HEADER ===== -->
+  <header>
+    <h1>HTML Asoslari</h1> <!-- Sahifa sarlavhasi -->
+    <p>Bu sahifa [ HyperText Markup Language ] teglarini o‘rganish uchun yaratilgan.</p>
+  </header>
+
+  <!-- ===== ASOSIY QISM ===== -->
+  <main>
+
+    <!-- SECTION 1: Matn teglar -->
+    <section>
+      <h2>1. Matn bilan ishlash</h2>
+      <p>Bu <strong>qalin</strong> va bu <em>kursiv</em> matn. Shuningdek, <u>pastiga chizilgan</u> va <mark>yoritilgan</mark> so‘zlar bor.</p>
+      <p><small>Kichik matn</small> va <span style="color:red;">rangli matn</span> ham ishlatish mumkin.</p>
+      <p><a href="https://najottalim.uz" target="_blank">Najot Ta’lim saytiga o‘tish</a></p> <!-- Havola -->
+    </section>
+
+    <!-- SECTION 2: Rasm -->
+    <section>
+      <h2>2. Rasm qo‘shish</h2>
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR7KnPkzrAAoJPzwgng_3o8IRVzcdze3ndR4g&s" alt="Namuna rasmi">
+      <!-- alt - rasm chiqmasa o‘rniga matn chiqadi -->
+    </section>
+
+    <!-- SECTION 3: Ro‘yxatlar -->
+    <section>
+      <h2>3. Ro‘yxatlar</h2>
+
+      <h3>Tartibsiz (unordered) ro‘yxat:</h3>
+      <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+      </ul>
+
+      <h3>Tartibli (ordered) ro‘yxat:</h3>
+      <ol>
+        <li>Birinchi bosqich</li>
+        <li>Ikkinchi bosqich</li>
+        <li>Uchinchi bosqich</li>
+      </ol>
+    </section>
+
+    <!-- SECTION 4: Jadval -->
+    <section>
+      <h2>4. Jadval</h2>
+      <table border="1" cellpadding="8" cellspacing="0">
+        <thead>
+          <tr>
+            <th>Ism</th>
+            <th>Yosh</th>
+            <th>Kasb</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Javohir</td>
+            <td>22</td>
+            <td>Frontend Dasturchi</td>
+          </tr>
+          <tr>
+            <td>Ali</td>
+            <td>25</td>
+            <td>Designer</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- SECTION 5: Forma -->
+    <section>
+      <h2>5. Forma (Form)</h2>
+      <form action="#" method="post">
+        <!-- inputlar foydalanuvchidan ma'lumot olish uchun -->
+        <label>Ismingiz:</label>
+        <input type="text" placeholder="Ismingizni kiriting"> <br><br>
+
+        <label>Email:</label>
+        <input type="email" placeholder="Email kiriting"> <br><br>
+
+        <label>Yosh:</label>
+        <input type="number" min="1" max="100"> <br><br>
+
+        <label>Parol:</label>
+        <input type="password" placeholder="Parol"> <br><br>
+
+        <label>Jins:</label><br>
+        <input type="radio" name="gender" value="male"> Erkak <br>
+        <input type="radio" name="gender" value="female"> Ayol <br><br>
+
+        <label>Qiziqishlaringiz:</label><br>
+        <input type="checkbox" value="coding"> Dasturlash <br>
+        <input type="checkbox" value="design"> Dizayn <br>
+        <input type="checkbox" value="sport"> Sport <br><br>
+
+        <label>Izoh:</label><br>
+        <textarea rows="3" cols="30" placeholder="Izoh yozing..."></textarea> <br><br>
+
+        <button type="submit">Yuborish</button>
+      </form>
+    </section>
+
+    <!-- SECTION 6: Div va Semantik Teglar -->
+    <section>
+      <h2>6. Div va Semantik Teglar</h2>
+      <div style="border:1px solid gray; padding:10px;">
+        Bu oddiy <code>&lt;div&gt;</code> konteyner — layout (joylashuv) uchun ishlatiladi.
+      </div>
+
+      <article>
+        <h3>Bu <code>&lt;article&gt;</code> misoli</h3>
+        <p>Bu teg mustaqil kontent uchun ishlatiladi, masalan blog posti yoki yangilik.</p>
+      </article>
+
+      <aside>
+        <p><code>&lt;aside&gt;</code> — qo‘shimcha ma’lumotlar yoki yon panel uchun.</p>
+      </aside>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <p>© 2025 Javohir tomonidan yaratilgan.</p>
+  </footer>
+
+  <!-- JS fayl ulangan -->
+  <script>
+    // Bu JavaScript kodi
+    console.log("HTML o'rganish boshlandi!");
+  </script>
+
+</body>
+</html>
